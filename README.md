@@ -13,3 +13,11 @@ The daily board resets at 00:00 UTC. There are 90 daily boards before the rotati
 ## The math
 
 Each overall rate is the sum of the group rates weighted by their case counts, divided by the team's total. Under the same weights, Red must lead because it has a strictly higher rate in all three groups. The shared-weight calculation describes the synthetic numbers; it does not prove causal effects. See [the Utah State teaching applet](https://www.usu.edu/math/schneit/ctis/SP/) and [Chambaz, Drouet and Memetea](https://www.numdam.org/item/JSFS_2020__161_1_42_0.pdf) for the case-mix visualization and the causal distinction respectively.
+
+## Test the rules
+
+```sh
+node --test puzzle.test.cjs
+```
+
+An independent search checks the shortest solution for every board in the bank. The tests also cover the UTC rollover and illegal or malformed saved swaps.
